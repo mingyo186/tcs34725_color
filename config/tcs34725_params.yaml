@@ -1,0 +1,18 @@
+tcs34725_color_node:
+  ros__parameters:
+    # ── Fake Mode ──────────────────────────────────────
+    fake_mode: true             # true: random data, false: real I2C
+
+    # ── I2C Settings ──────────────────────────────────
+    i2c_bus: 1                  # /dev/i2c-1
+    device_address: 0x29        # fixed address (TCS34725)
+
+    # ── Sensor Settings ───────────────────────────────
+    integration: "101ms"        # 2.4ms, 24ms, 50ms, 101ms, 154ms, 700ms
+    gain: "4x"                  # 1x, 4x, 16x, 60x
+
+    # ── Publish Rate ────────────────────────────────────
+    publish_rate: 5.0           # Hz
+
+    # ── TF Frame ────────────────────────────────────────
+    frame_id: "color_link"
